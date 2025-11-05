@@ -1,0 +1,669 @@
+C:\passion\Invoice\Ashwini\invoice\bin\Release\invoice.exe.manifest
+C:\passion\Invoice\Ashwini\invoice\bin\Release\invoice.application
+C:\passion\Invoice\Ashwini\invoice\bin\Release\invoice.exe
+C:\passion\Invoice\Ashwini\invoice\bin\Release\invoice.pdb
+C:\passion\Invoice\Ashwini\invoice\bin\Release\invoice.xml
+C:\passion\Invoice\Ashwini\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+C:\passion\Invoice\Ashwini\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+C:\passion\Invoice\Ashwini\invoice\bin\Release\CrystalDecisions.Shared.dll
+C:\passion\Invoice\Ashwini\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+C:\passion\Invoice\Ashwini\invoice\bin\Release\System.Web.Services.dll
+C:\passion\Invoice\Ashwini\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\passion\Invoice\Ashwini\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\passion\Invoice\Ashwini\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\passion\Invoice\Ashwini\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\passion\Invoice\Ashwini\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\passion\Invoice\Ashwini\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\passion\Invoice\Ashwini\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\passion\Invoice\Ashwini\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\passion\Invoice\Ashwini\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\passion\Invoice\Ashwini\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\passion\Invoice\Ashwini\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\passion\Invoice\Ashwini\invoice\bin\Release\FlashControlV71.dll
+C:\passion\Invoice\Ashwini\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\passion\Invoice\Ashwini\invoice\bin\Release\stdole.dll
+C:\passion\Invoice\Ashwini\invoice\bin\Release\ShockwaveFlashObjects.dll
+C:\passion\Invoice\Ashwini\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+C:\passion\Invoice\Ashwini\invoice\obj\Release\invoice.Form1.resources
+C:\passion\Invoice\Ashwini\invoice\obj\Release\invoice.Resources.resources
+C:\passion\Invoice\Ashwini\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+C:\passion\Invoice\Ashwini\invoice\obj\Release\invoice.exe.manifest
+C:\passion\Invoice\Ashwini\invoice\obj\Release\invoice.application
+C:\passion\Invoice\Ashwini\invoice\obj\Release\invoice.exe
+C:\passion\Invoice\Ashwini\invoice\obj\Release\invoice.xml
+C:\passion\Invoice\Ashwini\invoice\obj\Release\invoice.pdb
+G:\Ashwini\invoice\obj\Release\invoice.exe
+G:\Ashwini\invoice\obj\Release\invoice.xml
+G:\Ashwini\invoice\obj\Release\invoice.pdb
+D:\JM 916\Invoice\Ashwini\invoice\obj\Release\invoice.exe
+D:\JM 916\Invoice\Ashwini\invoice\obj\Release\invoice.xml
+D:\JM 916\Invoice\Ashwini\invoice\obj\Release\invoice.pdb
+D:\JM 916\Invoice\Ashwini\invoice\bin\Release\invoice.exe.manifest
+D:\JM 916\Invoice\Ashwini\invoice\bin\Release\invoice.application
+D:\JM 916\Invoice\Ashwini\invoice\bin\Release\invoice.exe
+D:\JM 916\Invoice\Ashwini\invoice\bin\Release\invoice.pdb
+D:\JM 916\Invoice\Ashwini\invoice\bin\Release\invoice.xml
+D:\JM 916\Invoice\Ashwini\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+D:\JM 916\Invoice\Ashwini\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+D:\JM 916\Invoice\Ashwini\invoice\bin\Release\CrystalDecisions.Shared.dll
+D:\JM 916\Invoice\Ashwini\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+D:\JM 916\Invoice\Ashwini\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\JM 916\Invoice\Ashwini\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\JM 916\Invoice\Ashwini\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\JM 916\Invoice\Ashwini\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\JM 916\Invoice\Ashwini\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\JM 916\Invoice\Ashwini\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\JM 916\Invoice\Ashwini\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\JM 916\Invoice\Ashwini\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\JM 916\Invoice\Ashwini\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\JM 916\Invoice\Ashwini\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\JM 916\Invoice\Ashwini\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\JM 916\Invoice\Ashwini\invoice\bin\Release\FlashControlV71.dll
+D:\JM 916\Invoice\Ashwini\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\JM 916\Invoice\Ashwini\invoice\bin\Release\stdole.dll
+D:\JM 916\Invoice\Ashwini\invoice\bin\Release\ShockwaveFlashObjects.dll
+D:\JM 916\Invoice\Ashwini\invoice\obj\Release\invoice.Form1.resources
+D:\JM 916\Invoice\Ashwini\invoice\obj\Release\invoice.Resources.resources
+D:\JM 916\Invoice\Ashwini\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+D:\JM 916\Invoice\Ashwini\invoice\obj\Release\invoice.exe.manifest
+D:\JM 916\Invoice\Ashwini\invoice\obj\Release\invoice.application
+D:\JM 916\Invoice\Ashwini\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\obj\Release\invoice.exe
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\obj\Release\invoice.xml
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\obj\Release\invoice.pdb
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\bin\Release\invoice.exe.manifest
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\bin\Release\invoice.application
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\bin\Release\invoice.exe
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\bin\Release\invoice.pdb
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\bin\Release\invoice.xml
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\bin\Release\CrystalDecisions.Shared.dll
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\bin\Release\FlashControlV71.dll
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\bin\Release\stdole.dll
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\bin\Release\ShockwaveFlashObjects.dll
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\obj\Release\invoice.Form1.resources
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\obj\Release\invoice.Resources.resources
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\obj\Release\invoice.exe.manifest
+C:\Users\Rajesh\Desktop\roopa jewells\invoice\obj\Release\invoice.application
+C:\Users\Rajesh\Desktop\latest invoice changes\roopa jewells\invoice\obj\Release\invoice.exe
+C:\Users\Rajesh\Desktop\latest invoice changes\roopa jewells\invoice\obj\Release\invoice.xml
+C:\Users\Rajesh\Desktop\latest invoice changes\roopa jewells\invoice\obj\Release\invoice.pdb
+C:\Users\Rajesh\Desktop\latest invoice changes\roopa jewells\invoice\bin\Release\invoice.exe.manifest
+C:\Users\Rajesh\Desktop\latest invoice changes\roopa jewells\invoice\bin\Release\invoice.application
+C:\Users\Rajesh\Desktop\latest invoice changes\roopa jewells\invoice\bin\Release\invoice.exe
+C:\Users\Rajesh\Desktop\latest invoice changes\roopa jewells\invoice\bin\Release\invoice.pdb
+C:\Users\Rajesh\Desktop\latest invoice changes\roopa jewells\invoice\bin\Release\invoice.xml
+C:\Users\Rajesh\Desktop\latest invoice changes\roopa jewells\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\Rajesh\Desktop\latest invoice changes\roopa jewells\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+C:\Users\Rajesh\Desktop\latest invoice changes\roopa jewells\invoice\bin\Release\CrystalDecisions.Shared.dll
+C:\Users\Rajesh\Desktop\latest invoice changes\roopa jewells\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+C:\Users\Rajesh\Desktop\latest invoice changes\roopa jewells\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\Rajesh\Desktop\latest invoice changes\roopa jewells\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\Rajesh\Desktop\latest invoice changes\roopa jewells\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\Rajesh\Desktop\latest invoice changes\roopa jewells\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\Rajesh\Desktop\latest invoice changes\roopa jewells\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\Rajesh\Desktop\latest invoice changes\roopa jewells\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\Rajesh\Desktop\latest invoice changes\roopa jewells\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\Rajesh\Desktop\latest invoice changes\roopa jewells\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\Rajesh\Desktop\latest invoice changes\roopa jewells\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\Rajesh\Desktop\latest invoice changes\roopa jewells\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\Rajesh\Desktop\latest invoice changes\roopa jewells\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\Rajesh\Desktop\latest invoice changes\roopa jewells\invoice\bin\Release\FlashControlV71.dll
+C:\Users\Rajesh\Desktop\latest invoice changes\roopa jewells\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\Rajesh\Desktop\latest invoice changes\roopa jewells\invoice\bin\Release\stdole.dll
+C:\Users\Rajesh\Desktop\latest invoice changes\roopa jewells\invoice\bin\Release\ShockwaveFlashObjects.dll
+C:\Users\Rajesh\Desktop\latest invoice changes\roopa jewells\invoice\obj\Release\invoice.Form1.resources
+C:\Users\Rajesh\Desktop\latest invoice changes\roopa jewells\invoice\obj\Release\invoice.Resources.resources
+C:\Users\Rajesh\Desktop\latest invoice changes\roopa jewells\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+C:\Users\Rajesh\Desktop\latest invoice changes\roopa jewells\invoice\obj\Release\invoice.exe.manifest
+C:\Users\Rajesh\Desktop\latest invoice changes\roopa jewells\invoice\obj\Release\invoice.application
+C:\Users\Rajesh\Desktop\pawn new format\MANGALORE JEWELS\invoice\obj\Release\invoice.exe
+C:\Users\Rajesh\Desktop\pawn new format\MANGALORE JEWELS\invoice\obj\Release\invoice.xml
+C:\Users\Rajesh\Desktop\pawn new format\MANGALORE JEWELS\invoice\obj\Release\invoice.pdb
+C:\Users\Rajesh\Desktop\pawn new format\MANGALORE JEWELS\invoice\bin\Release\invoice.exe.manifest
+C:\Users\Rajesh\Desktop\pawn new format\MANGALORE JEWELS\invoice\bin\Release\invoice.application
+C:\Users\Rajesh\Desktop\pawn new format\MANGALORE JEWELS\invoice\bin\Release\invoice.exe
+C:\Users\Rajesh\Desktop\pawn new format\MANGALORE JEWELS\invoice\bin\Release\invoice.pdb
+C:\Users\Rajesh\Desktop\pawn new format\MANGALORE JEWELS\invoice\bin\Release\invoice.xml
+C:\Users\Rajesh\Desktop\pawn new format\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\Rajesh\Desktop\pawn new format\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+C:\Users\Rajesh\Desktop\pawn new format\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.Shared.dll
+C:\Users\Rajesh\Desktop\pawn new format\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+C:\Users\Rajesh\Desktop\pawn new format\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\Rajesh\Desktop\pawn new format\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\Rajesh\Desktop\pawn new format\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\Rajesh\Desktop\pawn new format\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\Rajesh\Desktop\pawn new format\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\Rajesh\Desktop\pawn new format\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\Rajesh\Desktop\pawn new format\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\Rajesh\Desktop\pawn new format\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\Rajesh\Desktop\pawn new format\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\Rajesh\Desktop\pawn new format\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\Rajesh\Desktop\pawn new format\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\Rajesh\Desktop\pawn new format\MANGALORE JEWELS\invoice\bin\Release\FlashControlV71.dll
+C:\Users\Rajesh\Desktop\pawn new format\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\Rajesh\Desktop\pawn new format\MANGALORE JEWELS\invoice\bin\Release\stdole.dll
+C:\Users\Rajesh\Desktop\pawn new format\MANGALORE JEWELS\invoice\bin\Release\ShockwaveFlashObjects.dll
+C:\Users\Rajesh\Desktop\pawn new format\MANGALORE JEWELS\invoice\obj\Release\invoice.Form1.resources
+C:\Users\Rajesh\Desktop\pawn new format\MANGALORE JEWELS\invoice\obj\Release\invoice.Resources.resources
+C:\Users\Rajesh\Desktop\pawn new format\MANGALORE JEWELS\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+C:\Users\Rajesh\Desktop\pawn new format\MANGALORE JEWELS\invoice\obj\Release\invoice.exe.manifest
+C:\Users\Rajesh\Desktop\pawn new format\MANGALORE JEWELS\invoice\obj\Release\invoice.application
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\obj\Release\invoice.exe
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\obj\Release\invoice.xml
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\obj\Release\invoice.pdb
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\bin\Release\invoice.exe.manifest
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\bin\Release\invoice.application
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\bin\Release\invoice.exe
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\bin\Release\invoice.pdb
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\bin\Release\invoice.xml
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.Shared.dll
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\bin\Release\FlashControlV71.dll
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\bin\Release\stdole.dll
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\bin\Release\ShockwaveFlashObjects.dll
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\obj\Release\invoice.Form1.resources
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\obj\Release\invoice.Resources.resources
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\obj\Release\invoice.exe.manifest
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\obj\Release\invoice.application
+C:\Users\Rajesh\Desktop\invoice01-05-17\MANGALORE JEWELS\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+E:\asterix technology\invoice\MANGALORE JEWELS\invoice\obj\Release\invoice.exe
+E:\asterix technology\invoice\MANGALORE JEWELS\invoice\obj\Release\invoice.xml
+E:\asterix technology\invoice\MANGALORE JEWELS\invoice\obj\Release\invoice.pdb
+E:\asterix technology\invoice\MANGALORE JEWELS\invoice\bin\Release\invoice.exe.manifest
+E:\asterix technology\invoice\MANGALORE JEWELS\invoice\bin\Release\invoice.application
+E:\asterix technology\invoice\MANGALORE JEWELS\invoice\bin\Release\invoice.exe
+E:\asterix technology\invoice\MANGALORE JEWELS\invoice\bin\Release\invoice.pdb
+E:\asterix technology\invoice\MANGALORE JEWELS\invoice\bin\Release\invoice.xml
+E:\asterix technology\invoice\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+E:\asterix technology\invoice\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+E:\asterix technology\invoice\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.Shared.dll
+E:\asterix technology\invoice\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+E:\asterix technology\invoice\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\asterix technology\invoice\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\asterix technology\invoice\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\asterix technology\invoice\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\asterix technology\invoice\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\asterix technology\invoice\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\asterix technology\invoice\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\asterix technology\invoice\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\asterix technology\invoice\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\asterix technology\invoice\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\asterix technology\invoice\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\asterix technology\invoice\MANGALORE JEWELS\invoice\bin\Release\FlashControlV71.dll
+E:\asterix technology\invoice\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\asterix technology\invoice\MANGALORE JEWELS\invoice\bin\Release\stdole.dll
+E:\asterix technology\invoice\MANGALORE JEWELS\invoice\bin\Release\ShockwaveFlashObjects.dll
+E:\asterix technology\invoice\MANGALORE JEWELS\invoice\obj\Release\invoice.Form1.resources
+E:\asterix technology\invoice\MANGALORE JEWELS\invoice\obj\Release\invoice.Resources.resources
+E:\asterix technology\invoice\MANGALORE JEWELS\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+E:\asterix technology\invoice\MANGALORE JEWELS\invoice\obj\Release\invoice.exe.manifest
+E:\asterix technology\invoice\MANGALORE JEWELS\invoice\obj\Release\invoice.application
+E:\final gst invoices\MANGALORE JEWELS\invoice\obj\Release\invoice.exe
+E:\final gst invoices\MANGALORE JEWELS\invoice\obj\Release\invoice.xml
+E:\final gst invoices\MANGALORE JEWELS\invoice\obj\Release\invoice.pdb
+E:\final gst invoices\MANGALORE JEWELS\invoice\bin\Release\invoice.exe.manifest
+E:\final gst invoices\MANGALORE JEWELS\invoice\bin\Release\invoice.application
+E:\final gst invoices\MANGALORE JEWELS\invoice\bin\Release\invoice.exe
+E:\final gst invoices\MANGALORE JEWELS\invoice\bin\Release\invoice.pdb
+E:\final gst invoices\MANGALORE JEWELS\invoice\bin\Release\invoice.xml
+E:\final gst invoices\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+E:\final gst invoices\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+E:\final gst invoices\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.Shared.dll
+E:\final gst invoices\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+E:\final gst invoices\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\final gst invoices\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\final gst invoices\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\final gst invoices\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\final gst invoices\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\final gst invoices\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\final gst invoices\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\final gst invoices\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\final gst invoices\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\final gst invoices\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\final gst invoices\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\final gst invoices\MANGALORE JEWELS\invoice\bin\Release\FlashControlV71.dll
+E:\final gst invoices\MANGALORE JEWELS\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\final gst invoices\MANGALORE JEWELS\invoice\bin\Release\stdole.dll
+E:\final gst invoices\MANGALORE JEWELS\invoice\bin\Release\ShockwaveFlashObjects.dll
+E:\final gst invoices\MANGALORE JEWELS\invoice\obj\Release\invoice.Form1.resources
+E:\final gst invoices\MANGALORE JEWELS\invoice\obj\Release\invoice.Resources.resources
+E:\final gst invoices\MANGALORE JEWELS\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+E:\final gst invoices\MANGALORE JEWELS\invoice\obj\Release\invoice.exe.manifest
+E:\final gst invoices\MANGALORE JEWELS\invoice\obj\Release\invoice.application
+D:\Invoice GST\sahana\final gst invoices\MANGALORE JEWELS\invoice\obj\Release\invoice.exe
+D:\Invoice GST\sahana\final gst invoices\MANGALORE JEWELS\invoice\obj\Release\invoice.xml
+D:\Invoice GST\sahana\final gst invoices\MANGALORE JEWELS\invoice\obj\Release\invoice.pdb
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\bin\Release\invoice.exe.manifest
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\bin\Release\invoice.application
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\bin\Release\invoice.exe
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\bin\Release\invoice.pdb
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\bin\Release\invoice.xml
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.Shared.dll
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\bin\Release\FlashControlV71.dll
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\bin\Release\stdole.dll
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\bin\Release\ShockwaveFlashObjects.dll
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\obj\Release\invoice.Form1.resources
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\obj\Release\invoice.Resources.resources
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\obj\Release\invoice.exe.manifest
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\obj\Release\invoice.application
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\obj\Release\invoice.exe
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\obj\Release\invoice.xml
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\obj\Release\invoice.pdb
+C:\Users\User\Desktop\manushree\mahaveer jewellers\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+E:\final gst invoices\mahaveer jewellers\invoice\obj\Release\invoice.exe
+E:\final gst invoices\mahaveer jewellers\invoice\obj\Release\invoice.xml
+E:\final gst invoices\mahaveer jewellers\invoice\obj\Release\invoice.pdb
+E:\final gst invoices\mahaveer jewellers\invoice\bin\Release\invoice.exe.manifest
+E:\final gst invoices\mahaveer jewellers\invoice\bin\Release\invoice.application
+E:\final gst invoices\mahaveer jewellers\invoice\bin\Release\invoice.exe
+E:\final gst invoices\mahaveer jewellers\invoice\bin\Release\invoice.pdb
+E:\final gst invoices\mahaveer jewellers\invoice\bin\Release\invoice.xml
+E:\final gst invoices\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+E:\final gst invoices\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+E:\final gst invoices\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.Shared.dll
+E:\final gst invoices\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+E:\final gst invoices\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\final gst invoices\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\final gst invoices\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\final gst invoices\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\final gst invoices\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\final gst invoices\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\final gst invoices\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\final gst invoices\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\final gst invoices\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\final gst invoices\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\final gst invoices\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\final gst invoices\mahaveer jewellers\invoice\bin\Release\FlashControlV71.dll
+E:\final gst invoices\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\final gst invoices\mahaveer jewellers\invoice\bin\Release\stdole.dll
+E:\final gst invoices\mahaveer jewellers\invoice\bin\Release\ShockwaveFlashObjects.dll
+E:\final gst invoices\mahaveer jewellers\invoice\obj\Release\invoice.Form1.resources
+E:\final gst invoices\mahaveer jewellers\invoice\obj\Release\invoice.Resources.resources
+E:\final gst invoices\mahaveer jewellers\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+E:\final gst invoices\mahaveer jewellers\invoice\obj\Release\invoice.exe.manifest
+E:\final gst invoices\mahaveer jewellers\invoice\obj\Release\invoice.application
+\\DELL\sahana2\sahanainvoice backup04\formats\final gst invoices\mahaveer jewellers\invoice\obj\Release\invoice.exe
+\\DELL\sahana2\sahanainvoice backup04\formats\final gst invoices\mahaveer jewellers\invoice\obj\Release\invoice.xml
+\\DELL\sahana2\sahanainvoice backup04\formats\final gst invoices\mahaveer jewellers\invoice\obj\Release\invoice.pdb
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers\invoice\obj\Release\invoice.exe
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers\invoice\obj\Release\invoice.xml
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers\invoice\obj\Release\invoice.pdb
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers\invoice\bin\Release\invoice.exe.manifest
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers\invoice\bin\Release\invoice.application
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers\invoice\bin\Release\invoice.exe
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers\invoice\bin\Release\invoice.pdb
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers\invoice\bin\Release\invoice.xml
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.Shared.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers\invoice\bin\Release\FlashControlV71.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers\invoice\bin\Release\stdole.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers\invoice\bin\Release\ShockwaveFlashObjects.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers\invoice\obj\Release\invoice.Form1.resources
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers\invoice\obj\Release\invoice.Resources.resources
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers\invoice\obj\Release\invoice.exe.manifest
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers\invoice\obj\Release\invoice.application
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers - Copy\invoice\obj\Release\invoice.exe
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers - Copy\invoice\obj\Release\invoice.xml
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers - Copy\invoice\obj\Release\invoice.pdb
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers - Copy\invoice\bin\Release\invoice.exe.manifest
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers - Copy\invoice\bin\Release\invoice.application
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers - Copy\invoice\bin\Release\invoice.exe
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers - Copy\invoice\bin\Release\invoice.pdb
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers - Copy\invoice\bin\Release\invoice.xml
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers - Copy\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers - Copy\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers - Copy\invoice\bin\Release\CrystalDecisions.Shared.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers - Copy\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers - Copy\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers - Copy\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers - Copy\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers - Copy\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers - Copy\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers - Copy\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers - Copy\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers - Copy\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers - Copy\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers - Copy\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers - Copy\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers - Copy\invoice\bin\Release\FlashControlV71.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers - Copy\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers - Copy\invoice\bin\Release\stdole.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers - Copy\invoice\bin\Release\ShockwaveFlashObjects.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers - Copy\invoice\obj\Release\invoice.Form1.resources
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers - Copy\invoice\obj\Release\invoice.Resources.resources
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers - Copy\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers - Copy\invoice\obj\Release\invoice.exe.manifest
+D:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER\mahaveer jewellers - Copy\invoice\obj\Release\invoice.application
+D:\A.SASI\SASI EDITED INVOICE sourcecode\REFERENCE\mahaveer jewellers - Copy\invoice\obj\Release\invoice.exe
+D:\A.SASI\SASI EDITED INVOICE sourcecode\REFERENCE\mahaveer jewellers - Copy\invoice\obj\Release\invoice.xml
+D:\A.SASI\SASI EDITED INVOICE sourcecode\REFERENCE\mahaveer jewellers - Copy\invoice\obj\Release\invoice.pdb
+\\Anirudh-hp\latest invoices\SASIKALA\LATEST22-01-2019\mahaveer jewellers - Copy\invoice\obj\Release\invoice.exe
+\\Anirudh-hp\latest invoices\SASIKALA\LATEST22-01-2019\mahaveer jewellers - Copy\invoice\obj\Release\invoice.xml
+\\Anirudh-hp\latest invoices\SASIKALA\LATEST22-01-2019\mahaveer jewellers - Copy\invoice\obj\Release\invoice.pdb
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers - Copy\invoice\bin\Release\invoice.exe.manifest
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers - Copy\invoice\bin\Release\invoice.application
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers - Copy\invoice\bin\Release\invoice.exe
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers - Copy\invoice\bin\Release\invoice.pdb
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers - Copy\invoice\bin\Release\invoice.xml
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers - Copy\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers - Copy\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers - Copy\invoice\bin\Release\CrystalDecisions.Shared.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers - Copy\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers - Copy\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers - Copy\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers - Copy\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers - Copy\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers - Copy\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers - Copy\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers - Copy\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers - Copy\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers - Copy\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers - Copy\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers - Copy\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers - Copy\invoice\bin\Release\FlashControlV71.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers - Copy\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers - Copy\invoice\bin\Release\stdole.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers - Copy\invoice\bin\Release\ShockwaveFlashObjects.dll
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers - Copy\invoice\obj\Release\invoice.Form1.resources
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers - Copy\invoice\obj\Release\invoice.Resources.resources
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers - Copy\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers - Copy\invoice\obj\Release\invoice.exe.manifest
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers - Copy\invoice\obj\Release\invoice.application
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers - Copy\invoice\obj\Release\invoice.exe
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers - Copy\invoice\obj\Release\invoice.xml
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers - Copy\invoice\obj\Release\invoice.pdb
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\obj\Release\invoice.exe
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\obj\Release\invoice.xml
+E:\LATEST INVOICES\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\obj\Release\invoice.pdb
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\obj\Release\invoice.exe
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\obj\Release\invoice.xml
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\obj\Release\invoice.pdb
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\invoice.exe.manifest
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\invoice.application
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\invoice.exe
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\invoice.pdb
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\invoice.xml
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.Shared.dll
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\FlashControlV71.dll
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\stdole.dll
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\ShockwaveFlashObjects.dll
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\obj\Release\invoice.Form1.resources
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\obj\Release\invoice.Resources.resources
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\obj\Release\invoice.exe.manifest
+\\Anirudh-hp\latest invoices\SASIKALA\A.LATEST22-01-2019\mahaveer jewellers\invoice\obj\Release\invoice.application
+E:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER_OLD\A.LATEST22-01-2019\mahaveer jewellers\invoice\obj\Release\invoice.exe
+E:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER_OLD\A.LATEST22-01-2019\mahaveer jewellers\invoice\obj\Release\invoice.xml
+E:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER_OLD\A.LATEST22-01-2019\mahaveer jewellers\invoice\obj\Release\invoice.pdb
+E:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER_OLD\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\invoice.exe.manifest
+E:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER_OLD\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\invoice.application
+E:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER_OLD\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\invoice.exe
+E:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER_OLD\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\invoice.pdb
+E:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER_OLD\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\invoice.xml
+E:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER_OLD\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER_OLD\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER_OLD\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.Shared.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER_OLD\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER_OLD\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER_OLD\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER_OLD\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER_OLD\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER_OLD\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER_OLD\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER_OLD\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER_OLD\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER_OLD\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER_OLD\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER_OLD\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER_OLD\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\FlashControlV71.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER_OLD\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER_OLD\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\stdole.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER_OLD\A.LATEST22-01-2019\mahaveer jewellers\invoice\bin\Release\ShockwaveFlashObjects.dll
+E:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER_OLD\A.LATEST22-01-2019\mahaveer jewellers\invoice\obj\Release\invoice.Form1.resources
+E:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER_OLD\A.LATEST22-01-2019\mahaveer jewellers\invoice\obj\Release\invoice.Resources.resources
+E:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER_OLD\A.LATEST22-01-2019\mahaveer jewellers\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+E:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER_OLD\A.LATEST22-01-2019\mahaveer jewellers\invoice\obj\Release\invoice.exe.manifest
+E:\A.SASI\SASI EDITED INVOICE sourcecode\JEWELMASTER_OLD\A.LATEST22-01-2019\mahaveer jewellers\invoice\obj\Release\invoice.application
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\obj\Release\invoice.exe
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\obj\Release\invoice.xml
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\obj\Release\invoice.pdb
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\invoice.exe.manifest
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\invoice.application
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\invoice.exe
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\invoice.pdb
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\invoice.xml
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.Shared.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\FlashControlV71.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\stdole.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\ShockwaveFlashObjects.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\obj\Release\invoice.Form1.resources
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\obj\Release\invoice.Resources.resources
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\obj\Release\invoice.exe.manifest
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\obj\Release\invoice.application
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\obj\Release\invoice.exe
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\obj\Release\invoice.xml
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\obj\Release\invoice.pdb
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\invoice.exe.manifest
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\invoice.application
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\invoice.exe
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\invoice.pdb
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\invoice.xml
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.Shared.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\FlashControlV71.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\stdole.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\bin\Release\ShockwaveFlashObjects.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\obj\Release\invoice.Form1.resources
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\obj\Release\invoice.Resources.resources
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\obj\Release\invoice.exe.manifest
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mahaveer jewellers\invoice\obj\Release\invoice.application
+E:\INVOICES\mahaveer jewellers\invoice\obj\Release\invoice.exe
+E:\INVOICES\mahaveer jewellers\invoice\obj\Release\invoice.xml
+E:\INVOICES\mahaveer jewellers\invoice\obj\Release\invoice.pdb
+E:\INVOICES\mahaveer jewellers\invoice\bin\Release\invoice.exe.manifest
+E:\INVOICES\mahaveer jewellers\invoice\bin\Release\invoice.application
+E:\INVOICES\mahaveer jewellers\invoice\bin\Release\invoice.exe
+E:\INVOICES\mahaveer jewellers\invoice\bin\Release\invoice.pdb
+E:\INVOICES\mahaveer jewellers\invoice\bin\Release\invoice.xml
+E:\INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+E:\INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+E:\INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.Shared.dll
+E:\INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+E:\INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\INVOICES\mahaveer jewellers\invoice\bin\Release\FlashControlV71.dll
+E:\INVOICES\mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\INVOICES\mahaveer jewellers\invoice\bin\Release\stdole.dll
+E:\INVOICES\mahaveer jewellers\invoice\bin\Release\ShockwaveFlashObjects.dll
+E:\INVOICES\mahaveer jewellers\invoice\obj\Release\invoice.Form1.resources
+E:\INVOICES\mahaveer jewellers\invoice\obj\Release\invoice.Resources.resources
+E:\INVOICES\mahaveer jewellers\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+E:\INVOICES\mahaveer jewellers\invoice\obj\Release\invoice.exe.manifest
+E:\INVOICES\mahaveer jewellers\invoice\obj\Release\invoice.application
+H:\556-mahaveer jewellers\invoice\obj\Release\invoice.exe
+H:\556-mahaveer jewellers\invoice\obj\Release\invoice.xml
+H:\556-mahaveer jewellers\invoice\obj\Release\invoice.pdb
+H:\556-mahaveer jewellers\invoice\bin\Release\invoice.exe.manifest
+H:\556-mahaveer jewellers\invoice\bin\Release\invoice.application
+H:\556-mahaveer jewellers\invoice\bin\Release\invoice.exe
+H:\556-mahaveer jewellers\invoice\bin\Release\invoice.pdb
+H:\556-mahaveer jewellers\invoice\bin\Release\invoice.xml
+H:\556-mahaveer jewellers\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+H:\556-mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+H:\556-mahaveer jewellers\invoice\bin\Release\CrystalDecisions.Shared.dll
+H:\556-mahaveer jewellers\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+H:\556-mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+H:\556-mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+H:\556-mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+H:\556-mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+H:\556-mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+H:\556-mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+H:\556-mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+H:\556-mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+H:\556-mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+H:\556-mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+H:\556-mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+H:\556-mahaveer jewellers\invoice\bin\Release\FlashControlV71.dll
+H:\556-mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+H:\556-mahaveer jewellers\invoice\bin\Release\stdole.dll
+H:\556-mahaveer jewellers\invoice\bin\Release\ShockwaveFlashObjects.dll
+H:\556-mahaveer jewellers\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+H:\556-mahaveer jewellers\invoice\obj\Release\invoice.Form1.resources
+H:\556-mahaveer jewellers\invoice\obj\Release\invoice.Resources.resources
+H:\556-mahaveer jewellers\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+H:\556-mahaveer jewellers\invoice\obj\Release\invoice.exe.manifest
+H:\556-mahaveer jewellers\invoice\obj\Release\invoice.application
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\bin\Release\invoice.exe.manifest
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\bin\Release\invoice.application
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\bin\Release\invoice.exe
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\bin\Release\invoice.pdb
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\bin\Release\invoice.xml
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\bin\Release\CrystalDecisions.Shared.dll
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\bin\Release\FlashControlV71.dll
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\bin\Release\stdole.dll
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\bin\Release\ShockwaveFlashObjects.dll
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\obj\Release\invoice.Form1.resources
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\obj\Release\invoice.Resources.resources
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\obj\Release\invoice.exe.manifest
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\obj\Release\invoice.application
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\obj\Release\invoice.exe
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\obj\Release\invoice.xml
+C:\Users\shree\OneDrive\Desktop\Kumudu\2025_cust_inv_changes\556-mahaveer jewellers\invoice\obj\Release\invoice.pdb
